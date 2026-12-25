@@ -1,0 +1,58 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fb;
+    margin: 0;
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+    color: #302b63;
+}
+
+p {
+    text-align: center;
+    color: #666;
+}
+
+body > label,
+body > textarea {
+    display: block;
+    width: 80%;
+    max-width: 850px;
+    margin: 12px auto;
+}
+
+label {
+    font-weight: bold;
+}
+
+textarea {
+    min-height: 65px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+button {
+    display: block;
+    margin: 20px auto;
+    padding: 14px 25px;
+    background: #5145cd;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #3426a5;
+}
+
+h2 {
+    text-align: center;
+    color: #302b63;
+}

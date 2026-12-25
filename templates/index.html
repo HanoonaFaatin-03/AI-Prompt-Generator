@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Prompt Enhancer</title>
+    <link rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<h1>AI Prompt Enhancer</h1>
+
+<p>Build better prompts and get better AI answers.</p>
+
+<label>Task</label>
+<textarea id="task"></textarea>
+
+<label>Role</label>
+<textarea id="role"></textarea>
+
+<label>Context</label>
+<textarea id="context"></textarea>
+
+<label>Constraint</label>
+<textarea id="constraint"></textarea>
+
+<label>Output Format</label>
+<textarea id="format"></textarea>
+
+<label>Example</label>
+<textarea id="example"></textarea>
+
+<button onclick="generatePrompt()">
+    Generate Enhanced Prompt
+</button>
+
+<h2>Enhanced Prompt</h2>
+<textarea id="enhancedPrompt" readonly></textarea>
+
+<button onclick="generateAnswer()">
+    Generate AI Answer
+</button>
+
+<h2>AI Generated Answer</h2>
+<textarea id="answer" readonly></textarea>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
